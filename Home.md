@@ -1,0 +1,9 @@
+# November 2016
+## 0.2.1
+Added the MSDEPLOY_RENAME_LOCKED_FILES application setting value to the ARM Template. This will help avoid the #ERROR_FILE_IN_USE error many are getting deploying to Azure App Service.
+
+## 0.2.0
+At the Connect 2016 conference Application Insights went GA and added additional regions.  This release promoted the Application Insights location to a parameter that is set during the release.  This is a required upgrade from all previous version or your builds will fail. The previous location of Central US was has to be changed to South Central US.
+
+## 0.1.5
+Initial release
