@@ -1,4 +1,7 @@
 # November 2016
+## 0.2.2
+Build for ASP now uses the new .NET Core tasks.  The new task removes the need for the parameters.xml file in the .NET Core project.
+
 ## 0.2.1
 Added the MSDEPLOY_RENAME_LOCKED_FILES application setting value to the ARM Template. This will help avoid the #ERROR_FILE_IN_USE error many are getting deploying to Azure App Service.
 
