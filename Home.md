@@ -1,4 +1,7 @@
 # November 2016
+## 0.2.3
+Updated the Release Definition to enable Web Deploy. This used to be the default behavior but after the task was updated the default was not to use Web Deploy.  This change enables Web Deploy for the task.
+
 ## 0.2.2
 Build for ASP now uses the new .NET Core tasks.  The new task removes the need for the parameters.xml file in the .NET Core project.
 
