@@ -1,4 +1,7 @@
 # November 2016
+## 0.2.4
+Fixed issue with build of Node.js project on Hosted build agent.
+
 ## 0.2.3
 Updated the Release Definition to enable Web Deploy. This used to be the default behavior but after the task was updated the default was not to use Web Deploy.  This change enables Web Deploy for the task.
 
