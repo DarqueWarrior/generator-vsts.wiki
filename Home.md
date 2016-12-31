@@ -1,3 +1,7 @@
+# December 2016
+## 0.2.5
+Agent Pools and Azure Subscriptions are presented in a list instead of having to type in values.
+
 # November 2016
 ## 0.2.4
 Fixed issue with build of Node.js project on Hosted build agent.
