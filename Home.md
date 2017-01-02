@@ -1,4 +1,7 @@
 # December 2016
+## 0.2.6
+Fixed bug with Docker deployments. 
+
 ## 0.2.5
 Agent Pools and Azure Subscriptions are presented in a list instead of having to type in values.
 
