@@ -1,3 +1,7 @@
+# January 2017
+## Deprecated
+Replaced by [yo team](https://github.com/DarqueWarrior/generator-team)
+
 # December 2016
 ## 0.2.6
 Fixed bug with Docker deployments. 
